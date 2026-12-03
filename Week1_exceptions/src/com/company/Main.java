@@ -76,9 +76,12 @@ public class Main {
                 new BankAccount3("Mohammed", 1000);
 
         System.out.println(account.getBalance());
-
-        account.deposit(500);
-
+        try {
+              account.deposit(500);
+      } catch (InsufficientAmountException e) {
+            e.printStackTrace();
+        }
+        
         System.out.println(
                 "Balance: " + account.getBalance()
         );
