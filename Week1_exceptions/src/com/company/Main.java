@@ -77,8 +77,8 @@ public class Main {
 
         System.out.println(account.getBalance());
         try {
-              account.deposit(500);
-      } catch (InsufficientAmountException e) {
+              account.deposit(-500);
+      } catch (InvalidAmountException e) {
             e.printStackTrace();
         }
         
