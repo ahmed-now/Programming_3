@@ -10,8 +10,17 @@ public class BankAccount3 {
         this.balance = balance;
     }
 
-    public void deposit(double amount) {
+    public void deposit(double amount) throws InsufficientAomuntException {
+        
+         if (amount <= 0) {
+
+            throw new InsufficientAomuntException(
+                    "Insufficient amount"
+            );
+        }
+        
         balance += amount;
+        
     }
 
     public void withdraw(double amount) throws InsufficientBalanceException {
